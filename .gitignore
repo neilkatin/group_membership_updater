@@ -1,0 +1,4 @@
+.env
+private.key
+cert.crt
+o365_token.txt
